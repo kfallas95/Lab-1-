@@ -99,8 +99,8 @@ solicitudes = [
 CONFIGURACION = {
                   "soporte": {"departamento": "Tecnologia", "sla":4},
                   "compra": {"departamento": "Proveeduría", "sla":24},
-                  "reclamo": {"departamento": "Servicio al cliente", "sla":4},
-                  "consulta": {"departamento": "Atencion al cliente", "sla":4}
+                  "reclamo": {"departamento": "Servicio al cliente", "sla":8},
+                  "consulta": {"departamento": "Atencion al cliente", "sla":48}
 }
               
 def determinar_prioridad(psolicitud):
